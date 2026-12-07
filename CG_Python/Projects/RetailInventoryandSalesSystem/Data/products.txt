@@ -1,0 +1,2 @@
+101|HP Pavilion Gaming|Laptops|70000.00|4
+b1|Rich dad poor dad|Books|200.00|51
